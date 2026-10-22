@@ -20,4 +20,4 @@ Repositorio actual: https://emmllanitos.github.io/emmllanitos/
 
 @emmllanitos & @elempresario
 
-©2023
+©2026
