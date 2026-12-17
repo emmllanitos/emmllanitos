@@ -8,10 +8,10 @@
 
 Pueden contactarme en mis redes:
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/emmllanitos/)
-- 📷 [Instagram](https://www.instagram.com/emmllanitos/)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/soyelempresario/)
+- 📷 [Instagram](https://www.instagram.com/soyelempresario/)
 - 🎤 [Twitch](https://www.twitch.tv/elempresario)
-- ▶️ [YouTube](https://www.youtube.com/channel/UCGFpJ8EP4kkyWXcvwe7NIhg)
+- ▶️ [YouTube](https://www.youtube.com/@produciendodatos)
 
 🌐 Sitio web: [emmllanitos.github.io/emmllanitos](https://emmllanitos.github.io/emmllanitos/)
 
