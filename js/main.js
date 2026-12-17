@@ -33,6 +33,43 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // ---------- Tema claro / oscuro ----------
+  const raiz = document.documentElement;
+  const botonTema = document.querySelector(".theme-toggle");
+  const metaColor = document.querySelector('meta[name="theme-color"]');
+  const temaSistema = window.matchMedia("(prefers-color-scheme: dark)");
+
+  const aplicarTema = (tema) => {
+    raiz.dataset.theme = tema;
+    botonTema?.setAttribute("aria-label", tema === "dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro");
+    metaColor?.setAttribute("content", tema === "dark" ? "#0b1020" : "#f7f8fc");
+  };
+
+  const temaGuardado = () => {
+    try {
+      return localStorage.getItem("tema");
+    } catch {
+      return null;
+    }
+  };
+
+  aplicarTema(raiz.dataset.theme === "dark" ? "dark" : "light");
+
+  botonTema?.addEventListener("click", () => {
+    const nuevo = raiz.dataset.theme === "dark" ? "light" : "dark";
+    aplicarTema(nuevo);
+    try {
+      localStorage.setItem("tema", nuevo);
+    } catch {
+      // Sin almacenamiento (modo privado): el tema dura solo esta visita
+    }
+  });
+
+  // Si el visitante nunca eligio un tema, sigue los cambios del sistema
+  temaSistema.addEventListener("change", (e) => {
+    if (!temaGuardado()) aplicarTema(e.matches ? "dark" : "light");
+  });
+
   // ---------- Encabezado con fondo al hacer scroll ----------
   const marcarScroll = () => header?.classList.toggle("scrolled", window.scrollY > 20);
   marcarScroll();
