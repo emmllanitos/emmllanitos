@@ -926,6 +926,37 @@ h3 {
   font-size: 0.95rem;
 }
 
+.course-groups {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.course-platform {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.7rem;
+}
+
+.course-platform a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--acento);
+}
+
+.course-platform a:hover .icon-arrow {
+  transform: translateX(4px);
+}
+
+.course-platform small {
+  color: var(--suave);
+  font-weight: 600;
+}
+
 .course-list {
   display: grid;
   gap: 0.6rem;
