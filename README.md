@@ -1,22 +1,19 @@
-### emmllanitos/emmllanitos
+### ¡Hola, mucho gusto! 👋
 
-<!--GitHub followers GitHub repo size GitHub top language GitHub language count-->
+[![Seguidores en GitHub](https://img.shields.io/github/followers/emmllanitos?label=Seguidores&style=social)](https://github.com/emmllanitos)
 
-👋 ¡Hola mucho gusto!, soy Edwar Mayorga joven colombiano residente en la ciudad de Neiva,
-👀 Estoy interesado a colaborar en proyectos de de Python, JS, Bodegas de datos  y demas...
-📫 emmllanitos@hotmail.com
+- 🙋 Soy Edwar Mayorga, joven colombiano residente en la ciudad de Neiva.
+- 👀 Estoy interesado en colaborar en proyectos de Python, JS, bodegas de datos y demás.
+- 📫 emmllanitos@hotmail.com
+
 Pueden contactarme en mis redes:
 
-🔗 Linkedin
+- 🔗 [LinkedIn](https://www.linkedin.com/in/emmllanitos/)
+- 📷 [Instagram](https://www.instagram.com/emmllanitos/)
+- 🎤 [Twitch](https://www.twitch.tv/elempresario)
+- ▶️ [YouTube](https://www.youtube.com/channel/UCGFpJ8EP4kkyWXcvwe7NIhg)
 
-📷 Instagram
-
-🎤 Twitch
-
-💬 Twitter
-
-
-Repositorio actual: https://emmllanitos.github.io/emmllanitos/
+🌐 Sitio web: [emmllanitos.github.io/emmllanitos](https://emmllanitos.github.io/emmllanitos/)
 
 @emmllanitos & @elempresario
 
