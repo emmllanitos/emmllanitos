@@ -85,6 +85,22 @@ body {
   width: auto;
 }
 
+/* Boton del menu: sin estilos de boton del navegador */
+.nav-container .nav-menu-toggle {
+  display: block;
+  height: 100%;
+  aspect-ratio: 1;
+  padding: 15px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-container .nav-menu-toggle:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: -3px;
+}
+
 .nav-container .nav-box-menu .button-hamburguer {
   display: block;
   width: 100%;
@@ -107,6 +123,23 @@ body {
   height: 70px;
   width: 100%;
   align-items: center;
+}
+
+/* Con JavaScript el menu empieza cerrado; sin JavaScript queda siempre visible */
+.nav-container.menu-js .box-nav {
+  display: none;
+}
+
+.nav-container.menu-js.menu-abierto .box-nav {
+  display: flex;
+}
+
+.nav-container.menu-abierto .nav-box-menu .button-hamburguer {
+  display: none;
+}
+
+.nav-container.menu-abierto .nav-box-menu .button-close {
+  display: block;
 }
 
 .box-nav {
@@ -162,7 +195,7 @@ body {
   width: 100%;
 }
 
-.footer-box-social #container-social {
+.footer-box-social .container-social {
   display: flex;
   justify-content: center;
   flex-grow: 1;
