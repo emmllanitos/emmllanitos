@@ -660,6 +660,28 @@ h3 {
   font-weight: 700;
 }
 
+.company-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--acento);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.company-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.company-link .icon {
+  width: 0.95em;
+  height: 0.95em;
+  opacity: 0.75;
+}
+
 .job-client {
   color: var(--suave);
   font-weight: 500;
