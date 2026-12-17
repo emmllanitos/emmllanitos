@@ -117,7 +117,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // ---------- Cargos que rotan en la portada ----------
   const rotador = document.querySelector(".role-rotator");
-  const cargos = ["Ingeniero de Datos", "Desarrollador ETL", "Ingeniero de Software", "Líder técnico BI"];
+  const cargos = ["Ingeniero de Datos", "Desarrollador ETL", "Ingeniero de Software"];
   if (rotador && !reducirMovimiento) {
     let i = 0;
     setInterval(() => {
